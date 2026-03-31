@@ -1,21 +1,20 @@
 Elavarasu-E
 CV
-Hi, I'm Elavarasu E 👋
 
 M.Sc. Cyber Security — Bharathiar University  
 Advanced HPC-AI — C-DAC Chennai (2025)  
 Chennai, Tamil Nadu, India  
- elavarasue970@gmail.com  
+elavarasue970@gmail.com  
 
 
 
-🔧 Technical Skills
+Technical Skills
 
-Networking: TCP/IP · OSI Model · IPv4/IPv6 · DNS · DHCP · Routing & Switching  
-Security:Cyber Security · Wireshark · Packet Analysis · Network Monitoring  
-Systems:Linux · Windows Server · System Administration  
-Programming:Python · C++  
-Tools:Cisco Packet Tracer · Wireshark · OpenMP · Jupyter Notebook  
+Networking: TCP/IP,OSI Model,IPv4/IPv6,DNS,DHCP,Routing & Switching  
+Security:Cyber Security,Wireshark,Packet Analysis,Network Monitoring  
+Systems:Linux,Windows Server,System Administration  
+Programming:Python,C++  
+Tools:Cisco Packet Tracer,Wireshark,OpenMP,Jupyter Notebook  
 
 
 
